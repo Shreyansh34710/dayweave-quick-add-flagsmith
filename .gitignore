@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.vercel/
+.DS_Store
+*.log
+# Local planner exports and browser data must not be committed.
+dayweave-backup-*.json
+playwright-report/
+test-results/
